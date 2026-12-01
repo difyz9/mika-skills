@@ -8,6 +8,12 @@
       "sha256": "fdf156131283e959fbba2065a84b744cdf552e6352cf0ab307460400cc2e54ec"
     },
     {
+      "name": "metaso-h3-advanced",
+      "display": "Metaso 高级用法",
+      "description": "Metaso H3 的提示词优化（Context IR）、视频再生成、优先通道与参考素材组合，以及 Seedance 的边界",
+      "sha256": "d4ca4e91b9d81374e075d5e77ab18619ed36230e8118e08b9439b2b9d7df53ce"
+    },
+    {
       "name": "metaso-media",
       "display": "Metaso 生图生视频",
       "description": "用 Metaso MiniMax-H3 系列做文生图、文生视频、图生视频（首帧/尾帧/参考图）并取回文件",
