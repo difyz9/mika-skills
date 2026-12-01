@@ -5,7 +5,7 @@
       "name": "kie-metaso-media",
       "display": "KIE / Metaso 生图生视频",
       "description": "一个入口生成图片与视频：图片走 KIE GPT Image，视频与首尾帧走 Metaso H3 / Seedance，含提示词优化与 2K 再生成",
-      "sha256": "a76f48cdd4ad8f457754ed93b7e4d1b9921627a91f2755556a6e8b16319b34e2"
+      "sha256": "2ee43246ca327aa14fa61589e7c2bdce3b5c38e149528a8e468479c87b970b56"
     },
     {
       "name": "x-post-illustrated",

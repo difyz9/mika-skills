@@ -13,7 +13,7 @@ terms: ["生图", "生视频", "改图", "提示词优化"]
 - Key 放 /workspace/kie_key.txt 与 /workspace/metaso_key.txt；不在就请用户给一次并写入，之后不回显、不写进对话。
 - 沙箱要能联网；没有 curl，用 python3。
 
-## 选谁（路由）
+## 步骤
 
 | 要什么 | 用谁 | 接口 |
 | --- | --- | --- |
@@ -26,7 +26,7 @@ terms: ["生图", "生视频", "改图", "提示词优化"]
 
 型号与价格会变：调用前用 kie-models 技能里的 `GET /api/v1/models` 与 `GET /api/v1/models/<型号>/schema` 核对，不要只凭本文的型号名。
 
-## 两家返回形状不同（最容易错的地方）
+## 容易出错的地方
 
 | | KIE | Metaso |
 | --- | --- | --- |
@@ -61,7 +61,7 @@ while True:
 open("/workspace/out/media/"+mid+".mp4","wb").write(u.urlopen(t["content"]["url"]).read())
 ```
 
-## 硬约束（记这几条就够）
+### 两家的硬约束
 
 - KIE 图片：resolution 取 1K/2K/4K；2K 不支持 5:4、4:5、3:1、1:3、9:21，4K 不支持 3:1、1:3、9:21；background 只在 1K 生效；文生图带 input_urls、图生图不带参考图都会失败；1K 约 3 credits。
 - Metaso 视频：型号与分辨率绑定（H3 480p/768P/1080p/2K；seedance-2.0 到 4k；mini 与 fast 只有 480p/720p）；duration 4 起，H3 与 2.5 上限 30、seedance 15、2K 15；纯文字必须显式写 ratio；素材只收公开 http(s)。
