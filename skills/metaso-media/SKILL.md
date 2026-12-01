@@ -51,6 +51,8 @@ open(p,"wb").write(u.urlopen(url).read()); print(p,os.path.getsize(p))
 
 ## 容易出错的地方
 
+- 余额：GET /credits/balance，返回 balance 就是可用积分；提交前看一眼能省掉一次 402。
+
 - 视频型号和分辨率绑定：MiniMax-H3 支持 480p/768P/1080p/2K，seedance-2.0 支持 480p/720p/1080p/4k，seedance-2.0-mini 与 -fast 只有 480p/720p，seedance-2.5 没有 4k；传错档位直接被拒。
 - duration 范围 4 到型号上限（H3 与 2.5 是 30，seedance 是 15），2K 分辨率下上限降到 15。
 - 纯文字生成必须显式写 ratio；只有带参考素材时才能用 adaptive。

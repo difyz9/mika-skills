@@ -17,7 +17,7 @@
       "name": "metaso-media",
       "display": "Metaso 生图生视频",
       "description": "用 Metaso MiniMax-H3 系列做文生图、文生视频、图生视频（首帧/尾帧/参考图）并取回文件",
-      "sha256": "cfd942915a791ac58eb023a82f216b596376d75ab155e752d3679420615338c2"
+      "sha256": "1b06692851e2768577654ab4aab946e4636ae1c120b43943aabc41358ac395d1"
     },
     {
       "name": "x-post-illustrated",
