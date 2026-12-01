@@ -2,16 +2,10 @@
   "version": 1,
   "skills": [
     {
-      "name": "kie-image",
-      "display": "KIE 生图",
-      "description": "用 KIE 的 GPT Image 接口生成或改图：提交任务、轮询结果、把图下载到工作区",
-      "sha256": "58d7bd2905f32e6b97df54480ec9a15779e8a5fa120e1b656d9b89ffe67c0419"
-    },
-    {
-      "name": "metaso-media",
-      "display": "Metaso 生图生视频",
-      "description": "Metaso MiniMax-H3 全套接口：文生图、文生视频、图生视频、提示词优化、2K 再生成，含参数限制与轮询取件",
-      "sha256": "c1b1af3ea6d6c8a47f8365fd2afccb67c8031d26d578e585a5ba504bcd0a185a"
+      "name": "kie-metaso-media",
+      "display": "KIE / Metaso 生图生视频",
+      "description": "一个入口生成图片与视频：图片走 KIE GPT Image，视频与首尾帧走 Metaso H3 / Seedance，含提示词优化与 2K 再生成",
+      "sha256": "a76f48cdd4ad8f457754ed93b7e4d1b9921627a91f2755556a6e8b16319b34e2"
     },
     {
       "name": "x-post-illustrated",
@@ -23,7 +17,7 @@
       "name": "x-post-kie",
       "display": "KIE 生图发推",
       "description": "一条任务里用 KIE 生成配图并发到 X：生图、核对、存相册、发帖、回查",
-      "sha256": "d9a1b739983e718aa8bfa02feb319cd332f4d5c6a27d31822e2e52e59ba60074"
+      "sha256": "c8d8141e433d31aedc254e0d3903d4a4d910b5b125697ea4ed08ea92be52162a"
     }
   ]
 }

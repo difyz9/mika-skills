@@ -10,12 +10,12 @@ terms: ["发推", "配图", "生图"]
 ## 入口
 
 - 生图和发帖**必须在同一条任务里做完**：工作区按对话隔离，另起一条任务看不到上一轮生成的图。
-- 前置三样：kie-image 技能已收下（KIE key 在 /workspace/kie_key.txt）、X App 已登录、「允许脚本联网」开着。
+- 前置三样：kie-metaso-media 技能已收下（KIE key 在 /workspace/kie_key.txt）、X App 已登录、「允许脚本联网」开着。
 
 ## 步骤
 
 1. 先要齐再动手：文案（中文不超过 140 字）、画面 brief（主体、画风、构图、比例）、张数。默认 1 张 1K，约 3 credits。
-2. 用 skill_read 读 kie-image，照它给的 python 命令提交，只改 PROMPT、RATIO、RES。等返回 success，图落在 /workspace/out/images/。
+2. 用 skill_read 读 kie-metaso-media，照它给的 KIE 图片那段 python 提交，只改 PROMPT、RATIO、RES。等返回 success，图落在 /workspace/out/images/。
 3. 用 view_image 看一遍：主体对不对、构图是否留出放字的位置、画面里有没有拼错的字。不对就改 brief 重生成一次，不要连发同样的 prompt。
 4. 存相册：用 image_save。它报找不到服务时，退成把文件复制到 Pictures/Mika/ 并让媒体库登记，再从媒体库读回确认入库。
 5. 打开 X App 进发帖页：先输入文案，再从「照片 / 最近照片」选刚存的那张，发布。
