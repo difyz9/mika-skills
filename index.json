@@ -12,6 +12,12 @@
       "display": "发带图推文",
       "description": "在 X 发一条带配图的推文，先生成图片再发布，最后核实发布成功",
       "sha256": "b8259c0b09b7ec7c2bc90f3a026b0a25cc3c2aad91e5af15cdf65467f485d1ac"
+    },
+    {
+      "name": "x-post-kie",
+      "display": "KIE 生图发推",
+      "description": "一条任务里用 KIE 生成配图并发到 X：生图、核对、存相册、发帖、回查",
+      "sha256": "c3fde131263e0ad374f75e2f7e94f0e64d58006b7b1f9d6c73015c41f6389d62"
     }
   ]
 }
