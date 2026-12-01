@@ -40,6 +40,7 @@ for i,x in enumerate(json.loads(s["resultJson"])["resultUrls"]):
 ```
 
 4. 图要进相册或发给别的 App，用 image_save；要核对画面，用 view_image 打开下载下来的文件。
+5. 工作区按对话隔离：生图和后面的存相册、发帖要么一次做完；要分两次，提交时带同会话编号（task run --conversation），否则看不到上一轮的文件。
 
 ## 容易出错的地方
 
@@ -47,6 +48,7 @@ for i,x in enumerate(json.loads(s["resultJson"])["resultUrls"]):
 - 2K 不支持 5:4、4:5、3:1、1:3、9:21，4K 不支持 3:1、1:3、9:21；2.5 的 27:16、16:27、9:8、8:9 只在 1K；background 带到 2K 或 4K 上会被拒。
 - 文生图模型带 input_urls、图生图模型不带参考图，都会失败，重试同一个请求体没用。
 - 返回的 code 不是 200 就是被拒（鉴权、余额、参数），先读 msg 再改参数；任务失败看 failCode 和 failMsg。
+- 这台设备上 image_save 报找不到服务时，退成把文件复制到 Pictures/Mika/ 并让媒体库登记，再从媒体库记录确认入库，别只说「已保存」。
 - 每张都收费：GPT Image 2 的 1K 是 3 credits（约 0.015 美元），2K 是 5 credits；别为了挑一张反复提交同样的 prompt。
 - 模型和单价查 GET /api/v1/models?q=gpt-image-2，余额查 GET /api/v1/chat/credit，新系列（如 gpt-image-2-6）的参数以 GET /api/v1/models/<型号>/schema 为准。
 
