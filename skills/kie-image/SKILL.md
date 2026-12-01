@@ -9,6 +9,8 @@ terms: ["生图", "改图"]
 ---
 ## 入口
 
+> 型号与价格会变：下面的型号名是 2026-12-01 核对过的，调用前先用 `kie-models` 技能里的目录接口（`GET /api/v1/models`）确认还在售，参数以 `GET /api/v1/models/<型号>/schema` 为准。本技能只保留沙箱能直接跑的 python 配方和踩过的坑。
+
 - 独立服务 https://api.kie.ai ，请求头用 Authorization: Bearer <key> 鉴权，和 Mika 内置的图片模型无关，不用打开 App。
 - 在沙箱里跑命令，前提是「设置 › 文件与计算环境 › 允许脚本联网」开着。
 - Key 从工作区 /workspace/kie_key.txt 读；文件不在就请用户给一次并写入，之后不回显，也不写进技能或对话正文。
