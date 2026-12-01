@@ -5,7 +5,7 @@
       "name": "kie-image",
       "display": "KIE 生图",
       "description": "用 KIE 的 GPT Image 接口生成或改图：提交任务、轮询结果、把图下载到工作区",
-      "sha256": "fdf156131283e959fbba2065a84b744cdf552e6352cf0ab307460400cc2e54ec"
+      "sha256": "58d7bd2905f32e6b97df54480ec9a15779e8a5fa120e1b656d9b89ffe67c0419"
     },
     {
       "name": "metaso-media",
