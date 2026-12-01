@@ -8,6 +8,12 @@
       "sha256": "fdf156131283e959fbba2065a84b744cdf552e6352cf0ab307460400cc2e54ec"
     },
     {
+      "name": "metaso-media",
+      "display": "Metaso 生图生视频",
+      "description": "用 Metaso MiniMax-H3 系列做文生图、文生视频、图生视频（首帧/尾帧/参考图）并取回文件",
+      "sha256": "cfd942915a791ac58eb023a82f216b596376d75ab155e752d3679420615338c2"
+    },
+    {
       "name": "x-post-illustrated",
       "display": "发带图推文",
       "description": "在 X 发一条带配图的推文，先生成图片再发布，最后核实发布成功",
