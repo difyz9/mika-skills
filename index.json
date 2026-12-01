@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "x-post-illustrated",
+      "display": "发带图推文",
+      "description": "在 X 发一条带配图的推文，先生成图片再发布，最后核实发布成功",
+      "sha256": "8f2a5b0366f920f3fd0e370c69e94363b06733f8614c81da7b3e01751e971559"
+    }
+  ]
+}
