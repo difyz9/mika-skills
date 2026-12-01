@@ -5,13 +5,13 @@
       "name": "kie-image",
       "display": "KIE 生图",
       "description": "用 KIE 的 GPT Image 接口生成或改图：提交任务、轮询结果、把图下载到工作区",
-      "sha256": "d198c504410a299589352893329686acb49e75b6d2375b92b57a8eb46a5be4dd"
+      "sha256": "c2ab13d0fc9459cc464c216875fe8c13c98b0408b4be5c1deed277c4c10c17cf"
     },
     {
       "name": "x-post-illustrated",
       "display": "发带图推文",
       "description": "在 X 发一条带配图的推文，先生成图片再发布，最后核实发布成功",
-      "sha256": "8f2a5b0366f920f3fd0e370c69e94363b06733f8614c81da7b3e01751e971559"
+      "sha256": "b8259c0b09b7ec7c2bc90f3a026b0a25cc3c2aad91e5af15cdf65467f485d1ac"
     }
   ]
 }
